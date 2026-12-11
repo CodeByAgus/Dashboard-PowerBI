@@ -6,6 +6,8 @@ Este repositorio contiene el proyecto y la documentación de un dashboard intera
 
 El objetivo principal es visualizar y analizar la criticidad de la provisión de servicios por barrio y provincia, y el estado de la situación dominial.
 
+🔗 **[Ver el dashboard en Power BI](https://app.powerbi.com/groups/me/reports/3f02b5af-11af-4e08-8190-0b8e2eed0b2f/89a1c6a0a32e01856e1e?experience=power-bi)** (nuevo diseño)
+
 ---
 
 ## 🖼️ Vistas Previas del Dashboard
